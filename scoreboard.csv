@@ -1,0 +1,10 @@
+model,log,scale,k,train,valid,counts
+KMeans,False,False,3,0.633142,0.644748,72/82/0
+KMeans,False,True,3,0.478875,0.432087,66/85/3
+KMeans,True,False,3,0.560724,0.544544,56/86/12
+KMeans,True,True,3,0.516717,0.477248,60/83/11
+GaussianMixture,True,True,3,0.460073,0.423749,30/42/82
+KMeans,True,True,2,0.463253,0.437209,86/68
+KMeans,True,True,4,0.527132,0.473302,57/82/13/2
+KMeans,True,True,5,0.485670,0.471932,12/50/40/2/50
+KMeans,True,True,6,0.464582,0.434623,50/16/2/43/31/12
